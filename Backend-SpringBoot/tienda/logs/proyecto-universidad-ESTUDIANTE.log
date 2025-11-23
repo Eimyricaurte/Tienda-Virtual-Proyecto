@@ -1,0 +1,155 @@
+2025-11-23 00:00:03  INFO [http-nio-8081-exec-9] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas sin pago filtradas por usuario.
+2025-11-23 00:00:05  INFO [http-nio-8081-exec-2] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas pagadas filtradas por usuario.
+2025-11-23 00:00:07  INFO [http-nio-8081-exec-1] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas sin pago filtradas por usuario.
+2025-11-23 00:00:09  INFO [http-nio-8081-exec-4] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar todos los productos.->Admin
+2025-11-23 00:00:34  INFO [http-nio-8081-exec-7] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: eliminar producto.
+2025-11-23 00:00:34  WARN [http-nio-8081-exec-7] org.hibernate.engine.jdbc.spi.SqlExceptionHelper - SQL Error: 1451, SQLState: 23000
+2025-11-23 00:00:34 ERROR [http-nio-8081-exec-7] org.hibernate.engine.jdbc.spi.SqlExceptionHelper - Cannot delete or update a parent row: a foreign key constraint fails (`tiendadb`.`ventas`, CONSTRAINT `ventas_ibfk_2` FOREIGN KEY (`CodigoProducto`) REFERENCES `productos` (`Codigo`))
+2025-11-23 00:00:38  INFO [http-nio-8081-exec-6] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar todos los productos.->Admin
+2025-11-23 00:00:42  INFO [http-nio-8081-exec-9] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas sin pago filtradas por producto.
+2025-11-23 00:00:43  INFO [http-nio-8081-exec-2] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas pagadas filtradas por producto.
+2025-11-23 00:00:47  INFO [http-nio-8081-exec-3] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar todos los productos.->Admin
+2025-11-23 00:00:53  INFO [http-nio-8081-exec-4] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas sin pago filtradas por producto.
+2025-11-23 00:00:54  INFO [http-nio-8081-exec-7] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas pagadas filtradas por producto.
+2025-11-23 00:00:56  INFO [http-nio-8081-exec-6] uptc.co.tienda.Controller.UsuarioController - El administrador ingreso al sistema ---Listar usarios
+2025-11-23 00:01:00  INFO [http-nio-8081-exec-8] uptc.co.tienda.Controller.FacturaController - Solicitud para listar todas las facturas.
+2025-11-23 00:01:03  INFO [http-nio-8081-exec-9] uptc.co.tienda.Controller.FacturaController - Solicitud para listar todas las facturas.
+2025-11-23 00:01:45  INFO [main] uptc.co.tienda.TiendaApplication - Starting TiendaApplication using Java 17.0.8 with PID 18272 (D:\SpringBoot\TiendaBackend\tienda\target\classes started by ASUS in D:\SpringBoot\TiendaBackend\tienda)
+2025-11-23 00:01:45  INFO [main] uptc.co.tienda.TiendaApplication - No active profile set, falling back to 1 default profile: "default"
+2025-11-23 00:01:47  INFO [main] org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-23 00:01:48  INFO [main] org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 261 ms. Found 4 JPA repository interfaces.
+2025-11-23 00:01:50  INFO [main] org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2025-11-23 00:01:50  INFO [main] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-23 00:01:50  INFO [main] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-23 00:01:51  INFO [main] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-11-23 00:01:51  INFO [main] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 5345 ms
+2025-11-23 00:01:51  INFO [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-23 00:01:52  INFO [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4d4c1ba9
+2025-11-23 00:01:52  INFO [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-23 00:01:53  INFO [main] org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-23 00:01:53  INFO [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-23 00:01:53  INFO [main] org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-11-23 00:01:54  INFO [main] org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-23 00:01:54  WARN [main] org.hibernate.orm.deprecation - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-23 00:01:54  WARN [main] org.hibernate.orm.deprecation - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-11-23 00:01:54  INFO [main] org.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-23 00:01:56  INFO [main] org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-23 00:01:56  INFO [main] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-23 00:01:57  WARN [main] org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-23 00:01:57  INFO [main] org.springframework.validation.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-11-23 00:01:59  INFO [main] org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2025-11-23 00:01:59  INFO [main] uptc.co.tienda.TiendaApplication - Started TiendaApplication in 14.801 seconds (process running for 15.618)
+2025-11-23 00:05:44  INFO [main] uptc.co.tienda.TiendaApplication - Starting TiendaApplication using Java 17.0.8 with PID 9812 (D:\SpringBoot\TiendaBackend\tienda\target\classes started by ASUS in D:\SpringBoot\TiendaBackend\tienda)
+2025-11-23 00:05:44  INFO [main] uptc.co.tienda.TiendaApplication - No active profile set, falling back to 1 default profile: "default"
+2025-11-23 00:05:47  INFO [main] org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-23 00:05:48  INFO [main] org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 349 ms. Found 4 JPA repository interfaces.
+2025-11-23 00:05:50  INFO [main] org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2025-11-23 00:05:50  INFO [main] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-23 00:05:50  INFO [main] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-23 00:05:51  INFO [main] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-11-23 00:05:51  INFO [main] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 6713 ms
+2025-11-23 00:05:52  INFO [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-23 00:05:53  INFO [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2017f6e6
+2025-11-23 00:05:53  INFO [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-23 00:05:54  INFO [main] org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-23 00:05:54  INFO [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-23 00:05:54  INFO [main] org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-11-23 00:05:56  INFO [main] org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-23 00:05:56  WARN [main] org.hibernate.orm.deprecation - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-23 00:05:56  WARN [main] org.hibernate.orm.deprecation - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-11-23 00:05:56  INFO [main] org.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-23 00:05:59  INFO [main] org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-23 00:05:59  INFO [main] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-23 00:06:02  WARN [main] org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-23 00:06:02  INFO [main] org.springframework.validation.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-11-23 00:06:04  INFO [main] org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2025-11-23 00:06:04  INFO [main] uptc.co.tienda.TiendaApplication - Started TiendaApplication in 21.525 seconds (process running for 22.214)
+2025-11-23 00:08:19  INFO [http-nio-8081-exec-1] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-23 00:08:19  INFO [http-nio-8081-exec-1] org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-11-23 00:08:19  INFO [http-nio-8081-exec-1] org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-11-23 00:08:32  INFO [http-nio-8081-exec-4] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar catálogo de productos disponibles para usuarios.
+2025-11-23 00:08:33  INFO [http-nio-8081-exec-4] uptc.co.tienda.Controller.ProductoController - Usuario autenticado: angelachaparro@gmail.com
+2025-11-23 00:08:35  INFO [http-nio-8081-exec-5] uptc.co.tienda.Controller.VentaController - Solicitud para visualizar productos del carrito.
+2025-11-23 00:08:35  INFO [http-nio-8081-exec-5] uptc.co.tienda.Controller.VentaController - Usuario autenticado: angelachaparro@gmail.com
+2025-11-23 00:08:40  INFO [http-nio-8081-exec-7] uptc.co.tienda.Controller.FacturaController - Solicitud para iniciar proceso de pago.
+2025-11-23 00:09:16  INFO [http-nio-8081-exec-8] uptc.co.tienda.Controller.FacturaController - Confirmación de pago recibida desde el proveedor y actaulizacion en la db.
+2025-11-23 00:09:34  INFO [http-nio-8081-exec-10] uptc.co.tienda.Controller.FacturaController - Solicitud para mostrar el resultado de la transacción al usuario.
+2025-11-23 00:09:37  INFO [http-nio-8081-exec-1] uptc.co.tienda.Controller.UsuarioController - El administrador ingreso al sistema--Buscar usuario---
+2025-11-23 00:09:39  INFO [http-nio-8081-exec-2] uptc.co.tienda.Controller.FacturaController - Solicitud para listar facturas de un usuario.
+2025-11-23 00:09:46  INFO [http-nio-8081-exec-4] uptc.co.tienda.Controller.FacturaController - Solicitud para descargar archivo PDF de factura.
+2025-11-23 00:10:33  INFO [http-nio-8081-exec-6] uptc.co.tienda.Controller.UsuarioController - El administrador ingreso al sistema--Buscar usuario---
+2025-11-23 00:10:56  INFO [http-nio-8081-exec-8] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar todos los productos.->Admin
+2025-11-23 00:10:59  INFO [http-nio-8081-exec-1] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar todos los productos.->Admin
+2025-11-23 00:11:01  INFO [http-nio-8081-exec-2] uptc.co.tienda.Controller.UsuarioController - El administrador ingreso al sistema ---Listar usarios
+2025-11-23 00:11:05  INFO [http-nio-8081-exec-3] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas sin pago filtradas por usuario.
+2025-11-23 00:11:06  INFO [http-nio-8081-exec-4] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas pagadas filtradas por usuario.
+2025-11-23 00:12:17  INFO [http-nio-8081-exec-8] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar catálogo de productos disponibles para usuarios.
+2025-11-23 00:12:17  INFO [http-nio-8081-exec-8] uptc.co.tienda.Controller.ProductoController - Usuario autenticado: juanperez@gmail.com
+2025-11-23 00:12:21  INFO [http-nio-8081-exec-10] uptc.co.tienda.Controller.VentaController - Solicitud para registrar un producto en el carrito.
+2025-11-23 00:12:23  INFO [http-nio-8081-exec-1] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar catálogo de productos disponibles para usuarios.
+2025-11-23 00:12:23  INFO [http-nio-8081-exec-1] uptc.co.tienda.Controller.ProductoController - Usuario autenticado: juanperez@gmail.com
+2025-11-23 00:12:26  INFO [http-nio-8081-exec-2] uptc.co.tienda.Controller.VentaController - Solicitud para visualizar productos del carrito.
+2025-11-23 00:12:26  INFO [http-nio-8081-exec-2] uptc.co.tienda.Controller.VentaController - Usuario autenticado: juanperez@gmail.com
+2025-11-23 00:12:28  INFO [http-nio-8081-exec-3] uptc.co.tienda.Controller.VentaController - Solicitud para editar la cantidad de un producto en el carrito.
+2025-11-23 00:12:30  INFO [http-nio-8081-exec-4] uptc.co.tienda.Controller.VentaController - Solicitud para editar la cantidad de un producto en el carrito.
+2025-11-23 00:12:33  INFO [http-nio-8081-exec-5] uptc.co.tienda.Controller.UsuarioController - El administrador ingreso al sistema--Buscar usuario---
+2025-11-23 00:12:51  INFO [http-nio-8081-exec-7] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar todos los productos.->Admin
+2025-11-23 00:12:53  INFO [http-nio-8081-exec-6] uptc.co.tienda.Controller.UsuarioController - El administrador ingreso al sistema ---Listar usarios
+2025-11-23 00:12:57  INFO [http-nio-8081-exec-9] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas pagadas filtradas por usuario.
+2025-11-23 00:13:00  INFO [http-nio-8081-exec-8] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas sin pago filtradas por usuario.
+2025-11-23 00:13:01  INFO [http-nio-8081-exec-10] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas pagadas filtradas por usuario.
+2025-11-23 00:13:03  INFO [http-nio-8081-exec-1] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas sin pago filtradas por usuario.
+2025-11-23 00:13:07  INFO [http-nio-8081-exec-2] uptc.co.tienda.Controller.UsuarioController - El administrador ingreso al sistema ---Listar usarios
+2025-11-23 00:13:08  INFO [http-nio-8081-exec-3] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar todos los productos.->Admin
+2025-11-23 00:13:10  INFO [http-nio-8081-exec-4] uptc.co.tienda.Controller.UsuarioController - El administrador ingreso al sistema ---Listar usarios
+2025-11-23 00:13:13  INFO [http-nio-8081-exec-5] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas sin pago filtradas por usuario.
+2025-11-23 00:13:14  INFO [http-nio-8081-exec-7] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas pagadas filtradas por usuario.
+2025-11-23 00:13:15  INFO [http-nio-8081-exec-6] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas sin pago filtradas por usuario.
+2025-11-23 00:13:17  INFO [http-nio-8081-exec-9] uptc.co.tienda.Controller.UsuarioController - El administrador ingreso al sistema ---Listar usarios
+2025-11-23 00:13:20  INFO [http-nio-8081-exec-8] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas sin pago filtradas por usuario.
+2025-11-23 00:13:21  INFO [http-nio-8081-exec-10] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas pagadas filtradas por usuario.
+2025-11-23 00:13:23  INFO [http-nio-8081-exec-1] uptc.co.tienda.Controller.UsuarioController - El administrador ingreso al sistema ---Listar usarios
+2025-11-23 00:14:27  INFO [http-nio-8081-exec-3] uptc.co.tienda.Controller.VentaController - Solicitud para obtener ventas pagadas filtradas por usuario.
+2025-11-23 00:14:36  INFO [http-nio-8081-exec-6] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar catálogo de productos disponibles para usuarios.
+2025-11-23 00:14:36  INFO [http-nio-8081-exec-6] uptc.co.tienda.Controller.ProductoController - Usuario autenticado: juanperez@gmail.com
+2025-11-23 00:15:13  INFO [http-nio-8081-exec-9] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar catálogo de productos disponibles para usuarios.
+2025-11-23 00:15:13  INFO [http-nio-8081-exec-9] uptc.co.tienda.Controller.ProductoController - Usuario autenticado: juanperez@gmail.com
+2025-11-23 00:15:16  INFO [http-nio-8081-exec-8] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar catálogo de productos disponibles para usuarios.
+2025-11-23 00:15:16  INFO [http-nio-8081-exec-8] uptc.co.tienda.Controller.ProductoController - Usuario autenticado: juanperez@gmail.com
+2025-11-23 00:15:17  INFO [http-nio-8081-exec-10] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar catálogo de productos disponibles para usuarios.
+2025-11-23 00:15:17  INFO [http-nio-8081-exec-10] uptc.co.tienda.Controller.ProductoController - Usuario autenticado: juanperez@gmail.com
+2025-11-23 00:15:18  INFO [http-nio-8081-exec-1] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar catálogo de productos disponibles para usuarios.
+2025-11-23 00:15:18  INFO [http-nio-8081-exec-1] uptc.co.tienda.Controller.ProductoController - Usuario autenticado: juanperez@gmail.com
+2025-11-23 00:15:19  INFO [http-nio-8081-exec-2] uptc.co.tienda.Controller.UsuarioController - El administrador ingreso al sistema--Buscar usuario---
+2025-11-23 00:15:34  INFO [http-nio-8081-exec-4] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar catálogo de productos disponibles para usuarios.
+2025-11-23 00:15:34  INFO [http-nio-8081-exec-4] uptc.co.tienda.Controller.ProductoController - Usuario autenticado: juanperez@gmail.com
+2025-11-23 00:15:36  INFO [http-nio-8081-exec-5] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar catálogo de productos disponibles para usuarios.
+2025-11-23 00:15:36  INFO [http-nio-8081-exec-5] uptc.co.tienda.Controller.ProductoController - Usuario autenticado: juanperez@gmail.com
+2025-11-23 00:15:40  INFO [http-nio-8081-exec-6] uptc.co.tienda.Controller.VentaController - Solicitud para visualizar productos del carrito.
+2025-11-23 00:15:40  INFO [http-nio-8081-exec-6] uptc.co.tienda.Controller.VentaController - Usuario autenticado: juanperez@gmail.com
+2025-11-23 00:15:41  INFO [http-nio-8081-exec-9] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar catálogo de productos disponibles para usuarios.
+2025-11-23 00:15:41  INFO [http-nio-8081-exec-9] uptc.co.tienda.Controller.ProductoController - Usuario autenticado: juanperez@gmail.com
+2025-11-23 00:15:43  INFO [http-nio-8081-exec-8] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar catálogo de productos disponibles para usuarios.
+2025-11-23 00:15:43  INFO [http-nio-8081-exec-2] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: buscar productos por nombre (admin).
+2025-11-23 00:15:43  INFO [http-nio-8081-exec-8] uptc.co.tienda.Controller.ProductoController - Usuario autenticado: juanperez@gmail.com
+2025-11-23 00:15:43  INFO [http-nio-8081-exec-3] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: buscar productos por nombre (admin).
+2025-11-23 00:15:47  INFO [http-nio-8081-exec-4] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar catálogo de productos disponibles para usuarios.
+2025-11-23 00:15:47  INFO [http-nio-8081-exec-4] uptc.co.tienda.Controller.ProductoController - Usuario autenticado: juanperez@gmail.com
+2025-11-23 00:15:49  INFO [http-nio-8081-exec-6] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: buscar productos por nombre (admin).
+2025-11-23 00:15:49  INFO [http-nio-8081-exec-9] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: listar catálogo de productos disponibles para usuarios.
+2025-11-23 00:15:49  INFO [http-nio-8081-exec-9] uptc.co.tienda.Controller.ProductoController - Usuario autenticado: juanperez@gmail.com
+2025-11-23 00:15:49  INFO [http-nio-8081-exec-1] uptc.co.tienda.Controller.ProductoController - Solicitud recibida: buscar productos por nombre (admin).
